@@ -35,7 +35,7 @@ export function parseChatThreadId(value: string): ChatThreadId | null {
   }
 
   // SAFETY: the expression above accepts only canonical UUID-shaped opaque identifiers.
-  return value as ChatThreadId;
+  return value.toLowerCase() as ChatThreadId;
 }
 
 /** Create a new thread with a generated identifier and timestamp. */
